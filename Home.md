@@ -7,11 +7,10 @@ Welcome to the NNCF developer's wiki!
 ## Onboarding
 
 New for NNCF? Starts from here:
-* [Model Optimization Guide](https://docs.openvino.ai/latest/openvino_docs_model_optimization_guide.html)
+* [Model Optimization Guide](https://docs.openvino.ai/2024/openvino-workflow/model-optimization.html)
 
 ## Contributing
 * [NNCF Contributing Guide](https://github.com/openvinotoolkit/nncf/blob/develop/CONTRIBUTING.md)
 
 ## Developer docs
 * [Style Guide for Python Code](https://github.com/openvinotoolkit/nncf/blob/develop/docs/styleguide/PyGuide.md)
-* [How to trigger pre-commit jobs](https://github.com/openvinotoolkit/nncf/wiki/How-to-trigger-pre-commit-jobs)
